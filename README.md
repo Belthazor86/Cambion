@@ -47,7 +47,9 @@ graph TD
 > 
 > 📝 **Usage:** Cambion is for personal use only.
 >
-> 🆘 **Help:** If you have any issues with Cambion please reach out politely in GitHub Discussions
+> 🆘 **Help:** If you have any issues with Cambion please reach out politely in GitHub Discussions.
+>
+> 🛡️ **Security:** Cambion is scanned with VirusTotal.
 
 ---
 
