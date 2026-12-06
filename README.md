@@ -1,8 +1,7 @@
-# Cambion
 
-# **Absalom: Emulation Made Portable**   [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
+# **Cambion: Windows Games on SteamOS**   [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
-Absalom is a lightweight, portable ROM and emulator manager designed to launch games with compatible emulators seamlessly without requiring installation.
+Cambion is a lightweight, portable games manager designed to launch windows games (non steam games) without requiring installation.
 
 ---
 
@@ -52,11 +51,11 @@ graph TD
 
 **Project Guidelines**
 
-> 🚀 **Continuous improvement :** An ongoing effort to enhance Absalom.
+> 🚀 **Continuous improvement :** An ongoing effort to enhance Cambion.
 > 
-> 📝 **Usage:** Absalom is for personal use only.
+> 📝 **Usage:** Cambion is for personal use only.
 >
-> 🆘 **Help:** If you have any issues with Balrog please reach out politely in GitHub Discussions
+> 🆘 **Help:** If you have any issues with Cambion please reach out politely in GitHub Discussions
 
 ---
 
