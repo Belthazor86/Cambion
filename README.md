@@ -7,27 +7,26 @@ Cambion is a lightweight, portable games manager designed to launch windows game
 
 **Key Features**
 
-* **100% Portable:** Runs directly without installation—perfect for USB drives.
-* **Custom Emulators:** Easily add your preferred emulators to the `emulators/` directory.
-* **Organized ROM Management:** Store and sort ROMs inside designated folders.
-* **Manual Visual Slideshow:** Add game renders/artwork to display visual media while browsing.
+* **100% Portable:** Runs directly without installation.
+* **Custom Games:** Easily add your preferred games to the `games/` directory.
+* **Manual Visual Slideshow:** Add game artwork to display visual media while browsing.
+* **PC Recomps:** Add PC Recomps to expand game collection.
 
 ---
 
 **Instructions**
 
-1. Add your emulators and ROMs into their respective folders.
-2. To save disk space, ROMs should be compressed in `.zip` format, **except** for the consoles listed below:
-   * **3DS & Nintendo Switch:** Must remain in their original formats (e.g., `.3ds`, `.xci`, `.nsp`).
-   * **PSP, PS2, PS3 & GameCube:** Must be in `.iso` format.
-3. Select a game and an emulator from the drop-down menu, then click **Assign**.
-4. To set a default fallback, select only the emulator and click **Assign**. 
+1. Add your non steam games into the games folder.
+2. Add cover art into the posters folder. Ensure the posters name is the same name of the game folder
+3. Select a game and assign. Look for the executable file
+
+
 
 ---
 
 ```mermaid
 graph TD
-    Absalom["Absalom/"] --> folder1["emulators/"]
+    Cambion["Cambion/"] --> Games["God of War III Remastered/"]
 
     Absalom --> folder2["roms/"]
 
