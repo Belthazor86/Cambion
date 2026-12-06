@@ -28,23 +28,8 @@ Cambion is a lightweight, portable games manager designed to launch windows game
 graph TD
     Cambion["Cambion/"] --> Games["God of War III Remastered/"]
 
-    Absalom --> folder2["roms/"]
+    Cambion --> Posters["Posters/"]
 
-    Absalom --> folder3["renders/"]
-
-    folder1 --> file1["GBA/"]
-    folder1 --> file2["NDS/"]
-    folder1 --> file3["PSP/"]
-
-
-    folder2 --> file4["DeSmuME/"]
-    folder2 --> file5["Dolphin/"]
-    folder2 --> file6["DuckStation/"]
-
-
-    folder3 --> file7["Image1.jpg"]
-    folder3 --> file8["Image2.jpg"]
-    folder3 --> file9["Image3.jpg"]
 
 ```
 
