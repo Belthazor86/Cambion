@@ -1,7 +1,9 @@
 
 # **Cambion: Windows Games on SteamOS**   [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa)](https://github.com/sponsors/Belthazor86)
 
-Cambion is a lightweight, portable games manager designed to launch windows games (non steam games) without requiring installation.
+Origin: A cambion is the child produced from a human–demon sexual union, typically involving an incubus or a succubus **[more](https://en.wikipedia.org/wiki/Cambion)**
+
+Description: Cambion is a lightweight, portable games manager designed to launch windows games (non steam games) without requiring installation.
 
 ---
 
