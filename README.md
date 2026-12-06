@@ -30,9 +30,9 @@ graph TD
 
     Cambion --> Posters["Posters/"]
 
-    Cambion --> Games["The Legend of Korra/"]
+    Games --> file1["The Legend of Korra/"]
 
-    Cambion --> Posters["The Legend of Korra.jpg"]
+    Posters --> file2["The Legend of Korra.jpg"]
 
 
 
