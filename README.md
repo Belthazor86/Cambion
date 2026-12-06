@@ -26,9 +26,15 @@ Cambion is a lightweight, portable games manager designed to launch windows game
 
 ```mermaid
 graph TD
-    Cambion["Cambion/"] --> Games["God of War III Remastered/"]
+    Cambion["Cambion/"] --> Games["Games/"]
 
     Cambion --> Posters["Posters/"]
+
+    Cambion --> Games["The Legend of Korra/"]
+
+    Cambion --> Posters["The Legend of Korra.jpg"]
+
+
 
 
 ```
