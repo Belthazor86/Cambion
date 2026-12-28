@@ -3,7 +3,7 @@
 
 Origin: A Cambion is the offspring of a human (or mortal humanoid) and a demon or fiend—traditionally an incubus or succubus. **[more](https://en.wikipedia.org/wiki/Cambion)**
 
-Description: Cambion is a lightweight, portable games manager designed to launch windows games (non steam games) without requiring installation.
+Description: Cambion is a lightweight, portable games manager designed to launch windows games (non steam games) and recomps without requiring installation.
 
 ---
 
